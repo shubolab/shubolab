@@ -20,7 +20,6 @@
 
 - **Email**: wsb814183583@gmail.com
 - **WeChat**: i814183583
-- **Blog**: [shubo6.github.io](https://shubo6.github.io/)
 
 ---
 
