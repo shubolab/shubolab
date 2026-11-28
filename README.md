@@ -7,7 +7,7 @@
 ## 关于我 / About Me
 
 目前工作于 / Currently working on:
-- LLM 应用开发 / LLM Application Development
+- 智能体开发 / Super intelligence Agent
 - 网络安全 / Cybersecurity
 
 ### 💻 最近在用的开发语言 / Recent Languages
